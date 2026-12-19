@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node server.js",
-    "start": "node server.js",
+    "dev": "node init && node server.js",
+    "start": "node init && node server.js",
     "smoke": "node scripts/smoke.js"
   },
   "dependencies": {

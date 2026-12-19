@@ -1,5 +1,4 @@
 node_modules/
-.env
 .next/
 coverage/
 dist/
@@ -7,6 +6,4 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
+config.bat
